@@ -3681,8 +3681,6 @@
   "prefs.move_drag_highlights_tip": "Pois: kun Siirrä-toiminnon nuolilla vedetään komponenttia, osoittimen alla olevaa kohdetta ei korosteta, mikä pitää suuret kokoonpanot sulavina. Kun leikkaus tai analyysi on näkyvissä, kohde korostetaan silti, eikä niveliään pitkin vedetty osa koskaan korosta sitä.",
   "prefs.navigation.device": "Laite",
   "prefs.navigation_note": "Miten hiiri, kosketuslevy ja 3D-hiiri liikuttavat näkymää.",
-  "prefs.navigator_turn_around": "Näytä Käännä ympäri -painike akselinavigaattorissa",
-  "prefs.navigator_turn_around_help": "Näytä painike, joka kääntää näkymää 180° pystyakselinsa ympäri pitäen saman puolen ylöspäin. Poista tämä käytöstä palauttaaksesi navigaattorin aiemman asettelun.",
   "prefs.network_host_remove": "Poista",
   "prefs.network_locations": "Salli verkkosijainnit malleissa",
   "prefs.network_locations_note": "Pois: mallin linkitetyt tiedostot toisella tietokoneella (\\\\server\\share) avataan vain tässä luetelluilta palvelimilta tai sen jälkeen, kun sallit palvelimen kysyttäessä.",

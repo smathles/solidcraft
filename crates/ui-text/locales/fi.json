@@ -160,6 +160,8 @@
   "prefs.navigation.turntable": "Pyörivä alusta",
   "prefs.navigator_fit": "Sovita malli navigaattorin näkymänvaihdon jälkeen",
   "prefs.navigator_fit_note": "Navigaattorin pinta, kulma tai nuoli tai gizmon akseli myös katsoo mallin keskikohtaa siltä yhdeltä etäisyydeltä, jolta malli mahtuu näkyviin joka suunnasta (sen rajaava pallo). Aloitus käyttää samaa zoomausta ja keskipistettä, kun tämä on päällä, joten sen jälkeen valitut näkymät vain kääntyvät. Pois: näkymä kääntyy paikallaan säilyttäen kohteensa ja zoomauksensa.",
+  "prefs.navigator_turn_around": "Näytä Käännä ympäri -painike akselinavigaattorissa",
+  "prefs.navigator_turn_around_help": "Näytä painike, joka kääntää näkymää 180° pystyakselinsa ympäri pitäen saman puolen ylöspäin. Poista tämä käytöstä palauttaaksesi navigaattorin aiemman asettelun.",
   "prefs.not_on_gpu": "ei tällä GPU:lla",
   "prefs.operations_panel": "Näytä toiminnot näkymässä",
   "prefs.operations_panel_note": "Pitkät toiminnot (tiedoston avaaminen, piirteen laskeminen, agentin komento) näkyvät näkymän oikeassa alakulmassa edistymisineen ja painikkeella, joka peruu ne. Pois: Lasketaan-ilmoitus, kuten ennen.",
