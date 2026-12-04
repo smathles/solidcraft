@@ -221,9 +221,6 @@ fn mouse(s: &mut NavigationSettings, host: &mut impl PrefsHost, ui: &mut Ui, t: 
                 });
             });
         });
-        let touch =
-            crate::checkbox(ui, text("nav.touchscreen.label"), &mut s.touchscreen_navigation).backing_on_hover_text(text("nav.touchscreen.help"));
-        registry::publish_target("prefs:touchscreen_navigation", touch.rect);
         if s.nav == "maya" {
             let axis = crate::checkbox(ui, text("nav.zoom_drag_horizontal.label"), &mut s.maya_horizontal_zoom)
                 .backing_on_hover_text(text("nav.maya_horizontal_zoom.help"));

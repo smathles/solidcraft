@@ -618,7 +618,6 @@ impl FreeOrbitKey {
 pub const FIELDS: &[&str] = &[
     "nav",
     "nav_button_map",
-    "touchscreen_navigation",
     "free_orbit",
     "free_orbit_key",
     "roll_key",
@@ -676,8 +675,6 @@ pub struct NavigationSettings {
     /// after any keys (`shift+`, `ctrl+`, `alt+`). A button that is absent follows the mouse
     /// mapping. Empty by default.
     pub nav_button_map: BTreeMap<String, String>,
-    /// Touchscreen drags orbit/pan; off preserves the mouse mapping's selection behaviour.
-    pub touchscreen_navigation: bool,
     /// Opt in to rotation through both poles with roll, without the Shift axis-snap spring.
     pub free_orbit: bool,
     /// A key that, held when a mouse orbit drag starts, makes that drag the other orbit style:
@@ -776,7 +773,6 @@ impl Default for NavigationSettings {
         Self {
             nav: "fusion".into(),
             nav_button_map: BTreeMap::new(),
-            touchscreen_navigation: false,
             free_orbit: false,
             free_orbit_key: "none".into(),
             roll_key: "none".into(),
